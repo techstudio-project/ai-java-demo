@@ -1,0 +1,23 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: cola5-mall-backend
+  datasource:
+    url: jdbc:mysql://127.0.0.1:3306/cola_mall?useUnicode=true&characterEncoding=UTF-8&serverTimezone=UTC
+    username: root
+    password: root
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+mybatis-plus:
+  configuration:
+    map-underscore-to-camel-case: true
+  global-config:
+    db-config:
+      logic-delete-field: deleted
+
+security:
+  jwt:
+    secret: ReplaceThisWithAtLeast32LengthSecretKey2026
+    expire-seconds: 7200
